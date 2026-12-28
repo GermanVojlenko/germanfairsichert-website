@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=5.0">
   <title>German.Fairsichert-Beratung in Bielefeld-Sennestadt & OWL</title>
   <meta name="description" content="Persönliche Provinzial-Beratung in Bielefeld-Sennestadt: Auto, Haftpflicht, Berufsunfähigkeit, Altersvorsorge und Firmenkunden. Ibrahim Evlice & German Vojlenko, Vennhofallee 59.">
+  <link rel="icon" type="image/png" href="/Images/favicon.png">
+  <link rel="apple-touch-icon" href="/Images/favicon.png">
   <meta name="theme-color" content="#006341">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -66,9 +68,7 @@
       <a href="#leistungen" class="hover:text-provinzial-accent transition">Themenfelder</a>
       <a href="#services" class="hover:text-provinzial-accent transition">Services</a>
       <a href="#team" class="hover:text-provinzial-accent transition">Team</a>
-      <a href="#ueber-uns" class="hover:text-provinzial-accent transition">Über uns</a>
       <a href="#bewertungen" class="hover:text-provinzial-accent transition">Bewertungen</a>
-      <a href="#faq" class="hover:text-provinzial-accent transition">FAQ</a>
       <a href="#kontakt" class="hover:text-provinzial-accent transition">Kontakt &amp; Anfahrt</a>
     </nav>
   </header>
@@ -776,6 +776,13 @@
             <option value="Fahranfänger">Fahranfänger (Kfz)</option>
             <option value="Altersvorsorge Depot">Altersvorsorgedepot</option>
             <option value="Unfallversicherung">Unfallversicherung</option>
+            <option value="Photovoltaik">Photovoltaik & Immo Solar</option>
+            <option value="Mietkaution">Mietkaution</option>
+            <option value="Fahrrad">Fahrrad & E-Bike</option>
+            <option value="Pflege">Pflege & Pflege-Bahr</option>
+            <option value="Zahnzusatz">Zahnzusatzversicherung</option>
+            <option value="Krankentagegeld">Krankentagegeld</option>
+            <option value="Reiseversicherung">Reiseversicherung & Auslandsschutz</option>
           </select>
           <p class="text-xs text-slate-400">Du erhältst nur die gewählte Checkliste. Weitere E-Mails schicken wir nur, wenn du unten zustimmst.</p>
           <input type="text" id="pdf-name" autocomplete="name" enterkeyhint="next" placeholder="Vor- &amp; Nachname *" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white outline-none">
@@ -783,7 +790,6 @@
           <input type="email" id="pdf-email" autocomplete="email" inputmode="email" enterkeyhint="send" placeholder="E-Mail-Adresse *" class="w-full bg-slate-950 border border-slate-700 rounded-xl p-3 text-white outline-none">
         </div>
         <label class="flex items-start gap-2 text-xs text-slate-300"><input id="pdf-marketing" type="checkbox" class="mt-1 accent-green-600"><span>Zusätzlich möchte ich Tipps zu Versicherung und Vorsorge per E-Mail erhalten (freiwillig, jederzeit abbestellbar).</span></label>
-        <label class="flex items-start gap-2 text-xs text-slate-300"><input id="pdf-newsletter" type="checkbox" class="mt-1 accent-green-600"><span>Ich möchte den German.Fairsichert-Newsletter (du bestätigst per E-Mail).</span></label>
         <p class="text-xs text-slate-400">Wir nutzen deine Angaben nur, um dir die Checkliste zu schicken. <a href="https://www.provinzial.de/west/aussendienst/datenschutz.html?agn=53301" target="_blank" rel="noopener" class="underline">Datenschutz</a></p>
         <input id="pdf-website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hidden" type="text">
         <p id="pdf-error" class="text-xs text-rose-400 hidden">Bitte alle Felder vollständig ausfüllen.</p>
@@ -858,25 +864,26 @@
     const PROGRESS = { 1: 33, channel: 66, contact: 100, 'pdf-funnel': 100, 'pdf-success': 100, success: 100 };
     const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     // Thema im Funnel -> passende Checkliste (Schlüssel = Eintrag in pdf-katalog.json)
-    const PDF_TOPIC_SUGGESTIONS = {
-      'Kfz-Versicherungen': 'Kfz',
-      'Fahrradversicherung': 'Kfz',
-      'Wohnen & Gebäude': 'Haus & Wohnen',
-      'FondsRente Vario': 'ETF-Policen',
-      'Altersvorsorgedepot': 'Altersvorsorge Depot',
-      'Rechtsschutzversicherung': 'Rechtsschutz',
-      'Firmenkunden': 'Firmenkunden',
-      'Private Krankenversicherung (Angestellte)': 'PKV Voll',
-      'Private Krankenversicherung (Selbstständige)': 'PKV Voll',
-      'Private Krankenversicherung (Beamte)': 'PKV Voll',
-      'Private Krankenversicherung (Beamtenanwärter)': 'PKV Voll',
-      'Tierversicherung': 'Hunde',
-      'BU/DU/EU': 'BU/DU/EU',
-      'Haftpflichtversicherungen': 'Haftpflicht',
-      'Unfallversicherung': 'Unfallversicherung',
-      'Zahnzusatzversicherung': 'KV Zusatz'
-    };
-
+      const PDF_TOPIC_SUGGESTIONS = {
+  'Kfz-Versicherungen': 'Kfz',
+  'Fahrradversicherung': 'Fahrrad',
+  'Wohnen & Gebäude': 'Haus & Wohnen',
+  'FondsRente Vario': 'ETF-Policen',
+  'Altersvorsorgedepot': 'Altersvorsorge Depot',
+  'Rechtsschutzversicherung': 'Rechtsschutz',
+  'Firmenkunden': 'Firmenkunden',
+  'Private Krankenversicherung (Angestellte)': 'PKV Voll',
+  'Private Krankenversicherung (Selbstständige)': 'PKV Voll',
+  'Private Krankenversicherung (Beamte)': 'PKV Voll',
+  'Private Krankenversicherung (Beamtenanwärter)': 'PKV Voll',
+  'Tierversicherung': 'Hunde',
+  'BU/DU/EU': 'BU/DU/EU',
+  'Haftpflichtversicherungen': 'Haftpflicht',
+  'Unfallversicherung': 'Unfallversicherung',
+  'Zahnzusatzversicherung': 'Zahnzusatz',
+  'Pflegeversicherung': 'Pflege',
+  'Reiseversicherung': 'Reiseversicherung'
+};
     async function submitLead(data) {
       const res = await fetch('/.netlify/functions/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...data, tracking }) });
       const out = await res.json().catch(() => ({}));
@@ -920,7 +927,7 @@
       if (!EMAIL_RE.test(email)) return showError(err, 'Diese E-Mail-Adresse sieht nicht vollständig aus. Bitte prüfe sie.');
       err.classList.add('hidden'); btn.disabled = true; btn.textContent = 'Wird gesendet …';
       try {
-        await submitLead({ type: 'pdf', name, email, phone: $('pdf-phone').value.trim(), topic, marketingConsent: $('pdf-marketing').checked, newsletterConsent: $('pdf-newsletter').checked, website: $('pdf-website').value, consentVersion: '2026-10-v1' });
+        await submitLead({ type: 'pdf', name, email, phone: $('pdf-phone').value.trim(), topic, marketingConsent: $('pdf-marketing').checked, newsletterConsent: false, website: $('pdf-website').value, consentVersion: '2026-10-v1' });
         modalGoToStep('pdf-success');
       } catch (e) { showError(err, e.message); }
       finally { btn.disabled = false; btn.innerHTML = 'Checkliste senden <i class="fa-solid fa-paper-plane ml-1"></i>'; }
