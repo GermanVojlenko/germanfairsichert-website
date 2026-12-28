@@ -88,5 +88,47 @@
     "url": "https://drive.google.com/file/d/1edfgERQLJLa6U781vHjdwcxSNNSuFq9a/view?usp=sharing",
     "title": "Unfallversicherung",
     "topic": "Unfallversicherung"
+},
+  "Photovoltaik": {
+    "drive_id": "1O8oT6vxVFHYMxe7PQDWVjUagy77pEc3c",
+    "url": "https://drive.google.com/file/d/1O8oT6vxVFHYMxe7PQDWVjUagy77pEc3c/view?usp=sharing",
+    "title": "Photovoltaik & Immo Solar",
+    "topic": "Photovoltaik"
+  },
+  "Mietkaution": {
+    "drive_id": "1za3tHULzuoJewG4IeszwYbULXf4Zk7tO",
+    "url": "https://drive.google.com/file/d/1za3tHULzuoJewG4IeszwYbULXf4Zk7tO/view?usp=sharing",
+    "title": "Mietkaution",
+    "topic": "Mietkaution"
+  },
+  "Fahrrad": {
+    "drive_id": "1pVyINrFCh97qW6R8t03_2MfPwxvPFF6C",
+    "url": "https://drive.google.com/file/d/1pVyINrFCh97qW6R8t03_2MfPwxvPFF6C/view?usp=sharing",
+    "title": "Fahrrad & E-Bike",
+    "topic": "Fahrrad"
+  },
+  "Pflege": {
+    "drive_id": "117pMEG4lK7BDOnPyWwcG0VEkRYzDqbXU",
+    "url": "https://drive.google.com/file/d/117pMEG4lK7BDOnPyWwcG0VEkRYzDqbXU/view?usp=sharing",
+    "title": "Pflege & Pflege-Bahr",
+    "topic": "Pflege"
+  },
+  "Zahnzusatz": {
+    "drive_id": "1f8oExw1xc01ATFYfn1hlgl7KvPrsku6Z",
+    "url": "https://drive.google.com/file/d/1f8oExw1xc01ATFYfn1hlgl7KvPrsku6Z/view?usp=sharing",
+    "title": "Zahnzusatzversicherung",
+    "topic": "Zahnzusatz"
+  },
+  "Krankentagegeld": {
+    "drive_id": "1_U2I_RBFtMDfVDrUbmIMhet_d_KMWAX0",
+    "url": "https://drive.google.com/file/d/1_U2I_RBFtMDfVDrUbmIMhet_d_KMWAX0/view?usp=sharing",
+    "title": "Krankentagegeld",
+    "topic": "Krankentagegeld"
+  },
+  "Reiseversicherung": {
+    "drive_id": "13YNKFEAcfAdefRTgxsrsWJNW_n1mjzUc",
+    "url": "https://drive.google.com/file/d/13YNKFEAcfAdefRTgxsrsWJNW_n1mjzUc/view?usp=sharing",
+    "title": "Reiseversicherung & Auslandsschutz",
+    "topic": "Reiseversicherung"
   }
 }
